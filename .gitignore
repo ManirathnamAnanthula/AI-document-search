@@ -1,0 +1,7 @@
+.env
+.venv/
+.venv*/
+.faiss/
+.vscode/
+__pycache__/
+*.py[cod]
