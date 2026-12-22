@@ -1,7 +1,7 @@
 from pathlib import Path
 
 MAX_QUESTION_CHARS = 1500
-MAX_FILE_MB = 10
+MAX_FILE_MB = 50
 
 def validate_question(question: str):
     q = (question or "").strip()
